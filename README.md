@@ -1,9 +1,9 @@
-# Plateforme SaaS Insider
+# Insider SaaS Platform
 
-Plateforme web d'Insider Coaching (mentorat en finance de marché) : vente des programmes, espace élève et espace de gestion pour l'équipe, réunis dans une seule application.
+Web platform for Insider Coaching (financial markets mentoring): program sales, student area and team management space, in a single application.
 
-**Mon rôle :** responsable du projet — architecture, développement full-stack, authentification et gestion des accès, base de données.
+**My role:** project lead — architecture, full-stack development, authentication and access control, database.
 
 `Next.js` `TypeScript` `Supabase / PostgreSQL` `Vercel`
 
-> En cours de développement, projet d'entreprise : le code est privé. Détails sur demande.
+> In development, company project: the code is private. Details on request.
